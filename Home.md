@@ -11,5 +11,5 @@ All endpoints require no Authentication.
 Each endpoint manipulates or displays information related to the User whose
 Token is provided with the request:
 
-* [Get a single card](card/getCardById.md) : `GET /api/card/{id}`
+* [[Get a card by it's ID]] : `GET /api/card/{id}`
 
